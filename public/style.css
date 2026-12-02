@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7f8;
+    color: #263238;
+    line-height: 1.6;
+}
+
+header {
+    background: #075e5e;
+    color: white;
+    padding: 25px 8%;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+nav {
+    background: #064b4b;
+    padding: 14px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: white;
+}
+
+.hero h2 {
+    color: #075e5e;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.contact {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+
+.contact h2 {
+    color: #075e5e;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd5d8;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    background: #087777;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #064b4b;
+}
+
+#formStatus {
+    margin-top: 15px;
+    color: #087777;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #064b4b;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .contact {
+        margin: 20px;
+        padding: 22px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
