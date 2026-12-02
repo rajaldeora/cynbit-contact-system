@@ -7,3 +7,6 @@ dependencies = [
     "mysql-connector-python",
     "flask-cors"
 ]
+
+[tool.vercel]
+entrypoint = "backend.app:app"
