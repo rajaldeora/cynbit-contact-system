@@ -121,12 +121,12 @@
                 }
 
                 const inquiries = await response.json();
-                document.getElementById("totalInquiries").textContent = inquiries.length;
 
                 if (!Array.isArray(inquiries)) {
-                    throw new Error("Invalid inquiry data");
+                throw new Error("Invalid inquiry data");
                 }
 
+                document.getElementById("totalInquiries").textContent = inquiries.length;
                 table.innerHTML = "";
 
                 if (inquiries.length === 0) {
