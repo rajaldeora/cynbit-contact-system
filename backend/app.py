@@ -1,6 +1,5 @@
 from flask import Flask, request, jsonify, send_from_directory
-from database import save_inquiry, get_all_inquiries, delete_inquiry
-
+from .database import save_inquiry, get_all_inquiries, delete_inquiry
 app = Flask(
     __name__,
     static_folder="../public",
